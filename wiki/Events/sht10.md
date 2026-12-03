@@ -12,16 +12,14 @@ event:
     - Creatorsgarten
   leads:
     - peamz4
+    - khxmjarx
+    - nhongthong
   staff:
-    - boomchanotai
-    - chayapatr
     - dtinth
-    - jajar
     - khxmjarx
     - leomotors
     - poom
     - rayriffy
-    - saltyaom
     - siravijbb
     - peamz4
 ---
