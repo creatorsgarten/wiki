@@ -19,6 +19,7 @@ event:
     - khxmjarx
     - leomotors
     - poom
+    - juk
     - rayriffy
     - siravijbb
     - peamz4
