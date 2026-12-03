@@ -3,9 +3,9 @@ image: https://usercontent.creatorsgarten.org/c/v1793771037/64eb72f2bbb8d8434a04
 event:
   name: 'SRE is DEAD, LONG LIVE RELIABILITY'
   location: 'LINE MAN WONGNAI'
-  date: '2026-11-13'
+  date: '2027-01-22'
   time: '18:30-21:30'
-  unlisted: false
+  unlisted: true
   site: https://www.eventpop.me/e/182878/pem2027
   hosts:
     - Creatorsgarten
