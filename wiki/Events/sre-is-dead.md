@@ -23,5 +23,3 @@ event:
 :::lead
 TBD
 :::
-
-TBD
