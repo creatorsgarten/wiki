@@ -5,7 +5,7 @@ event:
   location: Cleverse
   date: "2026-10-10"
   endDate: "2026-10-11"
-  unlisted: false
+  unlisted: true
   site: https://stupid.hackathon.in.th/10/
   eventpopId: 170654
   hosts:
