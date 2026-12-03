@@ -27,6 +27,7 @@ The Stupid Hackathon in Thailand (past: The Stupid Hackathon Thailand) is a Crea
 - [[Events/sht7|The โง่ Hackathon ครั้งที่ 7 แห่งประเทศ Thailand]]
 - [[Events/sht8|THE STIPUD HONKATHACK IN THAILAND DAN OF SMILE FARANG TOOK JAI CHOB SI]]
 - [[Events/sht9|Stupido Hackettino ครั้งที่ ๙]]
+- [[Events/sht10|Stupid Hackathon X]]
 
 # Spinoff
 - [[Events/sht8125|The Stupid Hackathon Thailand X KMUTT ครั้งที่ 8.125]]
