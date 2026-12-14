@@ -1,7 +1,5 @@
 # Creatorsgarten Code of Conduct
 
-Last updated Dec 14, 2026
-
 ## Why we have this
 
 Good things get made by people who are not braced for impact. If you are busy worrying about being judged, cornered or talked over, you will not show the half-finished idea. And the half-finished idea is the whole point of what we do here.
