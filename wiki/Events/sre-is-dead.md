@@ -1,5 +1,5 @@
 ---
-image: https://placehold.co/600x600.png
+image: https://usercontent.creatorsgarten.org/c/v1797480255/6595726b52223e5be3ca9100/Hacker_event_page_square_800_800_1x_zf6gkk.webp
 event:
   name: 'SRE is DEAD, LONG LIVE RELIABILITY'
   location: 'LINE MAN WONGNAI'
