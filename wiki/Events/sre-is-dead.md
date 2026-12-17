@@ -15,7 +15,6 @@ event:
   staff:
     - dtinth
     - nattawatthongthong
-    - betich
     - juk
   eventpopId: '180913'
 ---
