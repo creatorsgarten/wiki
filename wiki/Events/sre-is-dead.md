@@ -1,5 +1,5 @@
 ---
-image: https://usercontent.creatorsgarten.org/c/v1797480255/6595726b52223e5be3ca9100/Hacker_event_page_square_800_800_1x_zf6gkk.webp
+image: https://usercontent.creatorsgarten.org/c/v1797480319/6595726b52223e5be3ca9100/Hacker_event_page_square_800_800_2x_y5j3wo.webp
 event:
   name: 'SRE is DEAD, LONG LIVE RELIABILITY'
   location: 'LINE MAN WONGNAI'
