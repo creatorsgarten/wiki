@@ -13,7 +13,7 @@ event:
   leads:
     - peamz4
     - khxmjarx
-    - nhongthong
+    - nattawatthongthong
   staff:
     - dtinth
     - khxmjarx
