@@ -5,7 +5,6 @@ event:
   location: 'LINE MAN WONGNAI'
   date: '2027-01-22'
   time: '18:30-21:30'
-  unlisted: falsed
   site: https://www.eventpop.me/e/182878/pem2027
   hosts:
     - Creatorsgarten
