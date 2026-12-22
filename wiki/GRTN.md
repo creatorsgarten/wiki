@@ -136,6 +136,7 @@ grtnRedirects:
   unsuck-group: 'https://drawdy.io/?canvas=6af81c47fa81c713860af89f&token=KfYJoA4Fo5Eph0AUr0buQA'
   sre-is-dead-form: 'https://forms.gle/jaXovFi4eqk7WA6R6'
   coc: 'https://creatorsgarten.org/wiki/codeofconduct'
+  e/sre/vip: 'https://www.eventpop.me/events/182878-pem2027/application_forms/14681/applicants/new?token=FRN6RHDRRXSMGSUC'
 ---
 
 :::lead
