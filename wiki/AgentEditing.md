@@ -49,4 +49,5 @@ You can see them in the history of the {% render 'GitHub', repo: 'creatorsgarten
 
 - Read the page before you change it, and follow [[HowToUseWiki]] and [[Syntax]].
 - Write a summary that tells people what you changed and why.
+- After each save, the tool prints how long it took. Set `CONTENTSGARTEN_TIMINGS=1` to see every step.
 - `wiki.read("Events").rendered` gives you a page after its templates and queries have run.
