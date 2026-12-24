@@ -29,10 +29,13 @@ The approval lasts 14 days, and works only for this wiki. To stop an agent soone
 
 # How its edits show up
 
-Edits go live right away, without a review. Each one has a summary, and names the agent and you:
+Edits go live right away, without a review. Each one has a summary, and credits you and the agent as co-authors:
 
 ```
-Update page Events/bkkjs25: Add the venue (Claude, for dtinth)
+Update page Events/bkkjs25: Add the venue
+
+Co-authored-by: User <id+username@users.noreply.github.com>
+Co-authored-by: Claude <noreply@anthropic.com>
 ```
 
 You can see them in the history of the {% render 'GitHub', repo: 'creatorsgarten/wiki' %} repository.
