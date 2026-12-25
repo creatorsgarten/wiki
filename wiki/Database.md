@@ -21,10 +21,25 @@ The schema is defined in [`parseFrontMatter.ts`](https://github.com/creatorsgart
 ## API
 
 ```
-GET https://wiki.creatorsgarten.org/api/contentsgarten/search?input={}
+GET https://wiki.creatorsgarten.org/api/wiki/pages?q={}
 ```
 
-The `input` property is a JSON object that represents [**filters**](#filtering-pages) to apply when searching for pages.
+The `q` parameter is a URL-encoded JSON object that represents [**filters**](#filtering-pages) to apply when searching for pages.
+
+The response lists the matching pages in `results`:
+
+```json
+{
+  "count": 1,
+  "results": [
+    {
+      "lastModified": "2023-07-23T15:23:41.000Z",
+      "pageRef": "Discord",
+      "frontMatter": { "grtn": "discord-guide" }
+    }
+  ]
+}
+```
 
 ## Usage in Liquid
 
