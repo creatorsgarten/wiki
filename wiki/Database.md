@@ -54,7 +54,7 @@ For example, check out the source code of these pages to see how Liquid is used 
 ## Filtering pages
 
 An empty filter `{}` will return all pages.
-However, only the first 256 results are returned.
+However, only the first 1,000 results are returned.
 By adding these properties, you can narrow down the results:
 
 | Property | Description |
