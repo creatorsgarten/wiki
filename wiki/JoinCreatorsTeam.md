@@ -18,7 +18,7 @@ Joining the GitHub organization is the final step to get full editing permission
 
 4. **You're in!** - Once you've accepted the invitation, you'll be able to edit wiki pages and contribute to all our projects. Welcome to Creatorsgarten!
 
-   **⏰ Important:** Due to caching, you may need to wait up to **5 minutes** after joining the team before you can edit wiki pages. If you see a "read-only" message when trying to edit, please wait a few minutes and try again.
+   **⏰ Important:** Due to caching, you may need to wait up to **1 minute** after joining the team before you can edit wiki pages. If you see a "read-only" message when trying to edit, please wait a minute and try again.
 
 ## Quick Guide to Creating Your First Pull Request
 
