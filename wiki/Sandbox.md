@@ -50,3 +50,5 @@ A RatingTally is used to display ratings in [[Feedback]] pages.
 Minimum and maximum values can be set.
 
 ::RatingTally{min=0 max=4 tally="2=1,3=2,4=3"}
+
+This line is a test of saving a page.
