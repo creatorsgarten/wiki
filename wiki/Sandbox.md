@@ -1,5 +1,5 @@
 ---
-thing: other stuff
+thing: a test save
 ---
 
 Use this sandbox to test out Markdown and {{page.thing}}.
